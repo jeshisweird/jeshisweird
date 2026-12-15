@@ -1,3 +1,1 @@
-# Hello
-
-[click me](https://jeshisweird.github.io/devLog/)
+[me](https://jeshisweird.github.io/devLog/)
